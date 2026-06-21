@@ -1,0 +1,9 @@
+# Reproducibility pin-set for cadasil_gates / reproduce_figure2
+# Tested on Python 3.11.  Newer minor versions of these libraries should
+# also work; pin only if you need exact byte-level reproduction.
+
+numpy>=1.24,<3.0
+pandas>=2.0,<3.0
+scikit-learn>=1.3,<2.0
+matplotlib>=3.7,<4.0
+openpyxl>=3.1,<4.0
